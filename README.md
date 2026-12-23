@@ -1,6 +1,6 @@
 # Portfolio website of Dr. Rahul Ravindran Pillai
 
-The whole website is one file: `index.html`. It needs no installation or build step. Open it in a browser to see the site.
+The website is one page, `index.html`, plus the portrait photo `rahul-pillai.jpg`. It needs no installation or build step. Open it in a browser to see the site.
 
 ## Common updates
 
